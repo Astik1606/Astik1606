@@ -1,17 +1,25 @@
 # Astemir Kishev
 
-**ML Engineer | Python, Machine Learning, Model Serving**
+**ML Engineer | Python, Machine Learning, Time Series, Model Serving**
 
-I build end-to-end machine learning projects: data preparation, feature engineering, model evaluation, and inference APIs. My current work focuses on tabular data, imbalanced classification, and turning notebooks into reproducible, testable services.
+I build end-to-end machine learning projects: data preparation, feature engineering, time-aware model evaluation, reproducible training pipelines, and inference APIs. My work covers tabular data, imbalanced classification, and time-series forecasting.
 
 ## Featured projects
 
-### [Credit Default Prediction](https://github.com/Astik1606/BankML)
+### [Bike Demand Forecasting API](https://github.com/Astik1606/BikeDemandForecast)
+
+Hourly demand forecasting with causal lag and rolling features, chronological validation, a seasonal-naive baseline, LightGBM, and recursive FastAPI inference.
+
+- Test MAE: **20.20**, compared with **63.27** for the seasonal baseline
+- Test RMSE: **30.87**, compared with **109.60** for the baseline
+- Includes data-quality handling, leakage tests, Docker, and reproducible metrics
+
+### [Credit Default Prediction and Training Pipeline](https://github.com/Astik1606/BankML)
 
 Credit-risk classification using payment histories from 3 million clients. Dask-based aggregation, payment-sequence features, and an ensemble of three LightGBM models.
 
 - Hold-out test ROC-AUC: **0.7272**
-- Validation ROC-AUC: **0.7417**
+- Configurable training CLI, model artifacts, optional MLflow tracking, and tests
 - Python, Dask, LightGBM, pandas, scikit-learn
 
 ### [Website Conversion Prediction API](https://github.com/Astik1606/SberAutopodpiska)
@@ -24,14 +32,14 @@ Target-action prediction for website visits, from exploratory analysis and model
 
 ## Technical toolkit
 
-- **Machine learning:** scikit-learn, XGBoost, LightGBM, feature engineering, imbalanced classification, ROC-AUC evaluation
+- **Machine learning:** scikit-learn, XGBoost, LightGBM, feature engineering, imbalanced classification, time-series forecasting, chronological validation
 - **Data:** Python, pandas, NumPy, Dask, PyArrow, Jupyter
-- **Serving and engineering:** FastAPI, Pydantic, Joblib, Docker, pytest, Git
+- **Serving and engineering:** FastAPI, Pydantic, Joblib, Docker, MLflow, pytest, Ruff, Git
 
 ## Current focus
 
-- Moving training workflows from notebooks to parameterized, reproducible pipelines
-- Model deployment, monitoring, and data drift detection
-- Improving evaluation through out-of-time validation and probability calibration
+- Forecast intervals, backtesting, and model monitoring
+- Data drift detection and production data-quality checks
+- Probability calibration and decision-threshold evaluation
 
-Open to **ML Engineer** opportunities. You can explore my project documentation and code in the repositories above.
+Open to **ML Engineer** opportunities. Project documentation, metrics, and reproducible code are available in the repositories above.
