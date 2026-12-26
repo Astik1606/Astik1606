@@ -30,6 +30,14 @@ Target-action prediction for website visits, from exploratory analysis and model
 - Typed request validation, health check, API tests, and Dockerfile
 - Python, XGBoost, scikit-learn, FastAPI, Docker, pytest
 
+### [ML Drift Monitor](https://github.com/Astik1606/MLDriftMonitor) — in progress
+
+Lightweight input-data drift monitoring for tabular ML. Compares reference and current datasets, calculates numeric and categorical PSI, and reports missing-value drift.
+
+- Python API and CLI with JSON reports and `stable / warning / alert` statuses
+- Reproducible example data and seven automated tests
+- Next: visual reports, FastAPI integration, Prometheus metrics, and Docker
+
 ## Technical toolkit
 
 - **Machine learning:** scikit-learn, XGBoost, LightGBM, feature engineering, imbalanced classification, time-series forecasting, chronological validation
